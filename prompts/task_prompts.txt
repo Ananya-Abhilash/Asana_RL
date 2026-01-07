@@ -1,0 +1,7 @@
+### Task name prompt (LLM)
+Generate realistic task titles for an engineering project. Use the pattern: [Component] - [Action] - [Short detail]. Examples:
+- API - Implement - rate limit handling
+- UI - Fix - button overflow on mobile
+
+### Task description prompt (LLM)
+Write a task description for a product feature. Include acceptance criteria as bullets, 1-3 short paragraphs, and optionally a reference link.

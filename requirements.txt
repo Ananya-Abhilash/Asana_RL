@@ -1,0 +1,13 @@
+# Core dependencies
+Faker>=18.9.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+
+# Scraper dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+
+# LLM dependencies (Optional but recommended for realism)
+openai>=1.0.0
+google-generativeai>=0.3.0
